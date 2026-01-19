@@ -1,0 +1,19 @@
+{
+  "name": "projeto-cypress",
+  "version": "1.0.0",
+  "description": "Automação E2E Coffee Cart com Cypress + Cucumber",
+  "license": "ISC",
+  "type": "commonjs",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run"
+  },
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^20.1.2",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
+    "cypress": "^13.0.0"
+  },
+  "cypress-cucumber-preprocessor": {
+    "stepDefinitions": "cypress/step_definitions/**/*.js"
+  }
+}
